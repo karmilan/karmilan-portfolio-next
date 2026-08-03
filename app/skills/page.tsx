@@ -1,5 +1,6 @@
 import PageHeading from "@/components/PageHeading";
 import ProgressBar from "@/components/ui/ProgressBar";
+import { skillCategories } from "@/types/data";
 
 const Skills = () => {
   return (
@@ -11,24 +12,26 @@ const Skills = () => {
             subtitle="Proficiencies that drive My Projects"
           />
 
-          <div className="mt-8">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 m-auto">
-              <div className="sm:p-10">
-                <ProgressBar skill="JavaScript" progress="75%" />
-                <ProgressBar skill="React" progress="80%" />
-                <ProgressBar skill="Next.js" progress="60%" />
-                <ProgressBar skill="ReactNative" progress="70%" />
-                <ProgressBar skill="Node.js" progress="50%" />
-                <ProgressBar skill="Express" progress="50%" />
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto text-left">
+            {skillCategories.map((categoryObj, idx) => (
+              <div
+                key={idx}
+                className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border border-gray-200 dark:border-gray-700 flex flex-col"
+              >
+                <h3 className="text-xl font-bold mb-4 text-teal-600 dark:text-teal-400 border-b border-gray-100 dark:border-gray-700 pb-2">
+                  {categoryObj.category}
+                </h3>
+                <div className="space-y-3">
+                  {categoryObj.skills.map((skill, sIdx) => (
+                    <ProgressBar
+                      key={sIdx}
+                      skill={skill.name}
+                      progress={skill.level}
+                    />
+                  ))}
+                </div>
               </div>
-              <div className="sm:p-10">
-                <ProgressBar skill="TypeScript" progress="70%" />
-                <ProgressBar skill="MongoDB" progress="75%" />
-                <ProgressBar skill="AWS" progress="50%" />
-                <ProgressBar skill="Figma" progress="80%" />
-                <ProgressBar skill=" Adobe XD" progress="75%" />
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </div>

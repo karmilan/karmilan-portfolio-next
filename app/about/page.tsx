@@ -1,6 +1,6 @@
 import PageHeading from "@/components/PageHeading";
 import ExperienceCard from "@/components/ui/ExperienceCard";
-import { Educations } from "@/types/data";
+import { Educations, myDetails } from "@/types/data";
 
 const About = () => {
   return (
@@ -17,14 +17,7 @@ const About = () => {
             <div>
               <h2 className="text-3xl font-semibold mb-4">Who Am I?</h2>
               <p className="text-lg text-justify leading-relaxed mb-6">
-                I am a passionate and dedicated Software Engineer with 3 years
-                of experience in full-stack development, specializing in both
-                front-end and back-end technologies. My expertise lies in
-                building scalable, high-performance applications using modern
-                frameworks like React and Node.js, and cloud platforms like AWS.
-                I have a strong background in UI/UX design, using tools such as
-                Adobe XD and Figma to create intuitive user interfaces that
-                enhance user experience.
+                {myDetails.description}
               </p>
 
               {/* Skills Section */}
