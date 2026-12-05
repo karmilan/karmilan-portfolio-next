@@ -133,6 +133,14 @@ export const Educations: Experiences[] = [
 
 export const projects: Projects[] = [
   {
+    title: "AI Customer Support Automation Platform",
+    description:
+      "Developed a full-stack AI-powered customer support platform using React, FastAPI, and PostgreSQL to automate ticket analysis and assist support agents. Integrated Groq LLM APIs to classify support tickets, detect sentiment and urgency, recommend priorities and departments, and generate contextual ticket summaries. Implemented structured LLM outputs with Pydantic validation to ensure reliable AI-generated analysis and response generation.",
+    technologies: ["Python", "FastAPI", "React", "TypeScript", "PostgreSQL", "SQLAlchemy", "Alembic", "Groq API", "Pydantic", "Tailwind CSS"],
+    image: "/images/projects/AI Customer Support Automation Platform.jpeg",
+    link: "https://ai-customer-support-kohl.vercel.app",
+  },
+  {
     title: "AI Knowledge Base Assistant (RAG-based)",
     description:
       "Developed a Retrieval-Augmented Generation (RAG) application for intelligent document question answering using FastAPI, React, LangChain, LangGraph, ChromaDB, and Groq Llama 3.1. Implemented document ingestion by parsing PDF files, chunking content with recursive character text splitting, generating semantic embeddings using HuggingFace all-MiniLM-L6-v2, and indexing documents in ChromaDB for similarity search.",
